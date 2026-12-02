@@ -1,0 +1,12 @@
+[project]
+name = "petitplanetuid"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "opencv-python>=5.1.0.95",
+    "pillow>=13.0.0",
+    "pyautogui>=0.9.54",
+    "pyscreeze>=1.0.1",
+]
